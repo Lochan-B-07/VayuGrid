@@ -5,8 +5,8 @@ import { useApp } from '../context/AppContext';
 import { CityBarChart } from '../components/charts/CityBarChart';
 import { LiveCounter } from '../components/charts/LiveCounter';
 import { LiveTickerStrip } from '../components/charts/LiveTickerStrip';
-import {
-  Activity, ShieldAlert, Eye, ArrowRight, Wind, Layers,
+import { 
+  Activity, ShieldAlert, Eye, ArrowRight, Wind, Layers, 
   Cpu, Compass, CheckCircle2, Radio, Zap, AlertTriangle, Building2, Flame, Users, FileText, Sparkles, X
 } from 'lucide-react';
 
@@ -288,10 +288,10 @@ export function LandingPage() {
 
         {/* Pan-India Archetype Telemetry Matrix */}
         <div className="govtech-card p-6 shadow-sm">
-          <CityBarChart
-            cities={cities}
-            selectedCityId="delhi"
-            onSelectCity={(city) => setSelectedCity(city)}
+          <CityBarChart 
+            cities={cities} 
+            selectedCityId="delhi" 
+            onSelectCity={(city) => setSelectedCity(city)} 
           />
         </div>
 
