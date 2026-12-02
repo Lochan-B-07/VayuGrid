@@ -5,8 +5,8 @@ import { useApp } from '../context/AppContext';
 import { CityBarChart } from '../components/charts/CityBarChart';
 import { LiveCounter } from '../components/charts/LiveCounter';
 import { LiveTickerStrip } from '../components/charts/LiveTickerStrip';
-import { 
-  Activity, ShieldAlert, Eye, ArrowRight, Wind, Layers, 
+import {
+  Activity, ShieldAlert, Eye, ArrowRight, Wind, Layers,
   Cpu, Compass, CheckCircle2, Radio, Zap, AlertTriangle, Building2, Flame, Users, FileText, Sparkles, X
 } from 'lucide-react';
 
@@ -29,7 +29,7 @@ export function LandingPage() {
                 <div className="space-y-2">
                   <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-200 border border-blue-400/30 text-3xs font-mono font-bold uppercase tracking-wider">
                     <Sparkles className="w-3 h-3 text-amber-300" />
-                    <span>SIH 2026 Grand Finale • Evaluator & Judge Walkthrough (90s)</span>
+                    <span>Build with AI: Code for Communities • National Grand Finale Walkthrough (90s)</span>
                   </div>
                   <h2 className="text-base sm:text-lg font-bold text-white tracking-tight">
                     Experience VayuGrid's Planetary-to-Pavement Loop in 4 Clicks:
@@ -288,10 +288,10 @@ export function LandingPage() {
 
         {/* Pan-India Archetype Telemetry Matrix */}
         <div className="govtech-card p-6 shadow-sm">
-          <CityBarChart 
-            cities={cities} 
-            selectedCityId="delhi" 
-            onSelectCity={(city) => setSelectedCity(city)} 
+          <CityBarChart
+            cities={cities}
+            selectedCityId="delhi"
+            onSelectCity={(city) => setSelectedCity(city)}
           />
         </div>
 
